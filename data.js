@@ -1,19 +1,3 @@
-/**
- * ============================================================================
- * ALI NOROUZI — ACADEMIC PORTFOLIO DATA (Single Source of Truth · v6)
- * ============================================================================
- * راهنمای سریع ویرایش:
- * 1. عکس پروفایل دایره‌ای: عکس خود (مثلاً profile.jpg) را در پوشه assets/ قرار داده
- *    و مقدار profilePhoto را به "assets/profile.jpg" تغییر دهید. قاب به شکل خودکار
- *    عکس را دایره‌ای و مرتب برش می‌زند.
- * 2. متن معرفی (LinkedIn About): متن بخش About لینکدین خود را در فیلد bio جایگزین کنید.
- * 3. لینک دانلود رزومه PDF: فایل PDF را در پوشه assets/ قرار داده و مقدار cvFile را
- *    به "assets/CV-Ali-Norouzi.pdf" تغییر دهید.
- * 4. آیکون‌های شبکه‌های علمی زیر عکس: هر زمان لینک googleScholar، orcid یا github را
- *    وارد کنید، آیکون دایره‌ای آن به‌صورت خودکار زیر عکس ظاهر می‌شود.
- * 5. اضافه کردن مقاله جدید: یک بلوک جدید به ابتدای آرایه publications اضافه کنید.
- * ============================================================================
- */
 
 window.PORTFOLIO_DATA = {
   profile: {
@@ -23,17 +7,17 @@ window.PORTFOLIO_DATA = {
     affiliation: "Bu-Ali Sina University",
     location: "Iran",
     availability: "Open to Ph.D. Opportunities & Research Collaborations",
-    // متن بخش About لینکدین خود را می‌توانید دقیقاً در این فیلد جایگزین کنید:
+   
     bio: "Construction Management researcher and technical office engineer focused on Generative AI in construction scheduling, multi-skilled resource optimization under uncertainty, and data-driven decision making for sustainable infrastructure.",
     email: "A.nowrouzi1998@gmail.com",
     linkedin: "https://www.linkedin.com/in/alinowrouzi",
     linkedinHandle: "in/alinowrouzi",
-    googleScholar: "", // لینک Google Scholar خود را در آینده اینجا قرار دهید
-    orcid: "",         // لینک ORCID خود را در آینده اینجا قرار دهید
-    github: "",        // لینک GitHub خود را در آینده اینجا قرار دهید
-    profilePhoto: "assets/avatar-placeholder.svg", // جایگزین کنید با: "assets/profile.jpg"
-    cvFile: "",        // جایگزین کنید با: "assets/CV-Ali-Norouzi.pdf"
-    lastUpdated: "October 2026"
+    googleScholar: "", 
+    orcid: "",        
+    github: "",       
+    profilePhoto: "assets/generated-image.png",
+    cvFile: "",     
+    lastUpdated: "December 2026"
   },
 
   metrics: [
@@ -104,22 +88,19 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  /*
-   * مرتب‌شده به ترتیب سال (جدیدترین در بالا)
-   * فیلدهای لینک اختیاری: link | fullTextLink | doi
-   */
+  
   publications: [
     {
       year: "2026",
       dateLabel: "2026",
       title: "Challenges and Solutions of Artificial Intelligence in Construction Management: A Systematic Evidence-Maturity Review (2020–2026)",
-      authors: "Ali Norouzi et al.",
+      authors: "Razi, N., Samsami, R. & Norouzi, A.",
       venue: "Journal Manuscript (Systematic Review)",
       status: "Under Submission",
       type: "Journal Review",
-      link: "",         // پس از انتشار، لینک مقاله را اینجا قرار دهید
-      fullTextLink: "", // لینک PDF یا Preprint (اختیاری)
-      doi: "",          // لینک مستقیم DOI (اختیاری)
+      link: "",         
+      fullTextLink: "", 
+      doi: "",         
       apa: "Norouzi, A. (2026). Challenges and Solutions of Artificial Intelligence in Construction Management: A Systematic Evidence-Maturity Review (2020–2026). Manuscript under submission.",
       bibtex: "@article{norouzi2026ai_review,\n  title={Challenges and Solutions of Artificial Intelligence in Construction Management: A Systematic Evidence-Maturity Review (2020--2026)},\n  author={Norouzi, Ali},\n  year={2026},\n  note={Under submission}\n}"
     },
